@@ -1,13 +1,15 @@
 import range from '../utils/range.js'
+import powers from './common/powers.js'
 import metallicRatio from './common/ratio.js'
 import goldenTriangle from './gold/triangle.js'
 
 const ratios = range(10).map(metallicRatio)
-const [platinum, _, silver, bronce, copper, nickel, aluminium, iron, tin, lead] = ratios
+let [platinum, gold, silver, bronce, copper, nickel, aluminium, iron, tin, lead] = ratios
 
-const gold = {
-    ratio: metallicRatio(1),
-    triangle: goldenTriangle, 
+gold = {
+    ratio: gold,
+    powers: powers(gold),
+    triangle: goldenTriangle,
 }
 
 const metals = { platinum, gold, silver, bronce, copper, nickel, aluminium, iron, tin, lead }
