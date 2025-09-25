@@ -1,5 +1,6 @@
 import range from '../utils/range.js'
 import powers from './common/powers.js'
+import angles from './common/angles.js'
 import metallicRatio from './common/ratio.js'
 import goldenTriangle from './gold/triangle.js'
 
@@ -9,6 +10,7 @@ let [platinum, gold, silver, bronce, copper, nickel, aluminium, iron, tin, lead]
 gold = {
     ratio: gold,
     powers: powers(gold),
+    angles: angles(gold),
     triangle: goldenTriangle,
 }
 
