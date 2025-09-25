@@ -17,3 +17,5 @@ gold = {
 const metals = { platinum, gold, silver, bronce, copper, nickel, aluminium, iron, tin, lead }
 
 export default metals
+
+console.log(gold)
